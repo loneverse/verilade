@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verilade, AI software for global shipping</title>
+<meta name="description" content="AI software for global shipping. Catch costly problems early, avoid wrong charges and stay ahead of every deadline.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Verilade: AI software for global shipping">
+<meta property="og:description" content="Catch costly problems early, avoid wrong charges and stay ahead of every deadline.">
+<meta property="og:image" content="https://loneverse.github.io/verilade/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23124e96'/%3E%3Cellipse cx='16' cy='16' rx='11' ry='7' fill='none' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <nav class="wrap nav" aria-label="Main">
+    <a class="brand" href="index.html"><svg viewBox="0 0 34 26" aria-hidden="true"><path d="M20 2.5C10 .5 2 5 1.800 13 1.600 21 9 24.500 18 24c9-.5 14.500-5 14.200-11.500C32 5.500 24 1.500 14.500 3.500" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M11 9.500l5.500 7.500L23 8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Verilade</a>
+    <a href="#ai">The AI</a>
+    <a href="#app">The app</a>
+    <a href="#delay">What it costs</a>
+    <a href="problems.html">The problems</a>
+    <a class="spare" href="#building">How it works</a>
+    <a class="nav-button" href="https://www.linkedin.com/in/ayubnganga" data-goatcounter-click="message-ayub" data-goatcounter-title="Pressed Message Ayub">Message Ayub</a>
+  </nav>
+  <div class="wrap intro">
+    <h1>Find the mistake before customs does</h1>
+    <div class="intro-text">
+      <p class="about"><strong>Verilade is AI software for global shipping.</strong> It catches costly problems early, protects you from wrong charges, and keeps you ahead of every deadline.</p>
+      <div class="actions">
+        <button id="check" class="primary" type="button" data-goatcounter-click="run-verilade" data-goatcounter-title="Pressed Run Verilade">Run Verilade</button>
+        <button id="reset" class="quiet" type="button" hidden>Start again</button>
+      </div>
+      <p class="sample" id="source">Sample shipment. The companies and figures are invented.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="wrap desk" id="try" aria-label="Shipping documents">
+    <p id="lead" class="lead">Three companies typed out this one shipment. A single wrong number can hold the container at customs.</p>
+    <div id="docs" class="docs"></div>
+    <div class="picker">
+      <p id="picker-label">Pick a problem and see it on the papers</p>
+      <div id="scenarios" class="chips" role="group" aria-labelledby="picker-label"></div>
+    </div>
+  </section>
+
+  <section class="wrap results" aria-label="Results">
+    <div class="results-head">
+      <h2 id="verdict" aria-live="polite">Can you spot them first?</h2>
+      <p id="verdict-note">Three details change from one document to the next. Find them, then press the button.</p>
+    </div>
+    <div class="results-grid" id="results-grid" hidden>
+      <ol id="findings" class="findings"></ol>
+      <aside id="request" class="request" hidden>
+        <div class="request-head">
+          <h3>The correction request</h3>
+          <button id="copy" class="secondary" type="button">Copy it</button>
+        </div>
+        <pre id="request-text" tabindex="0"></pre>
+        <p class="small">Written for you. A person checks it before it goes anywhere.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="extract" id="ai">
+    <div class="wrap">
+      <div class="extract-head">
+        <h2>AI that reads what suppliers really send</h2>
+        <p>No two suppliers lay out a document the same way, so fixed templates keep breaking. Verilade&rsquo;s AI reads the page the way a person does. It finds the importer whether the paper says &ldquo;Sold to&rdquo;, &ldquo;Ship to&rdquo; or &ldquo;Consignee&rdquo;.</p>
+      </div>
+      <div id="scan-tabs" class="chips" role="group" aria-label="Choose a scan"></div>
+      <div class="extract-grid">
+        <div id="scan" class="scan"></div>
+        <div>
+          <h3>What the AI takes from it</h3>
+          <ul id="extracted" class="extracted"></ul>
+          <button id="reconcile" class="primary" type="button" data-goatcounter-click="reconcile-scans" data-goatcounter-title="Pressed Reconcile all three">Reconcile all three</button>
+        </div>
+      </div>
+      <p class="small">A prepared example on invented documents. The AI reader is in testing, and we&rsquo;ll run it live with you on a call.</p>
+      <div class="promises">
+        <div><h3>It copies, it doesn&rsquo;t correct</h3><p>The AI is set up to take down what&rsquo;s printed, even when it looks wrong. If a detail is missing it leaves a blank, and it flags what&rsquo;s hard to read.</p></div>
+        <div><h3>Rules make the comparison</h3><p>AI does the reading. Fixed rules compare the numbers and codes and do the sums, so the same details always give the same answer.</p></div>
+        <div><h3>A person has the last word</h3><p>Verilade finds the problem and writes the message. Your team decides what gets sent.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap hard-pages" id="hard">
+    <div class="list-head">
+      <h2>Stained, torn, faded, or not in English</h2>
+      <p>Real paperwork gets photographed on a dashboard, copied until it fades, and printed in the supplier&rsquo;s language. Verilade is built for those pages too: to clean them up, give you the details in English, and say what it can&rsquo;t read instead of guessing.</p>
+    </div>
+    <div id="hard-tabs" class="chips" role="group" aria-label="Choose a page"></div>
+    <div class="extract-grid">
+      <div>
+        <div class="compare" id="compare">
+          <img id="after" src="samples/hard/packing-list-after.jpg" width="1000" height="1414" alt="">
+          <img id="before" src="samples/hard/packing-list-before.jpg" width="1000" height="1414" alt="">
+          <i id="seam" aria-hidden="true"></i>
+        </div>
+        <label class="slide">Slide to compare the original with the cleaned-up page <input id="slide" type="range" min="0" max="100" value="50"></label>
+      </div>
+      <div>
+        <h3 id="hard-title"></h3>
+        <ul id="hard-details" class="extracted"></ul>
+      </div>
+    </div>
+    <p class="hard-result"><b>One real mistake: 604 cartons on the packing list, 640 on the other two papers.</b> The ink blot, the torn corner and the change of language aren&rsquo;t reported as mistakes.</p>
+    <p class="small">The cleaned-up pages are the app&rsquo;s own work. The details are a prepared example on invented documents, because the AI reading is still in testing.</p>
+  </section>
+
+  <section class="app-tour" id="app">
+    <div class="wrap">
+      <div class="list-head">
+        <h2>The Verilade app</h2>
+        <p>One place for each shipment, from the first scan to the last bill. These are screens from the app, using sample shipments with prepared answers.</p>
+      </div>
+      <div id="tour-tabs" class="chips" role="group" aria-label="Choose a screen"></div>
+      <figure>
+        <picture><source id="tour-phone" media="(max-width: 620px)" srcset="screens/home-phone.webp" width="750" height="1440"><img id="tour" src="screens/home-wide.webp" width="1920" height="1290" alt="" loading="lazy"></picture>
+        <figcaption id="tour-text" aria-live="polite"></figcaption>
+      </figure>
+      <a class="primary" href="https://www.linkedin.com/in/ayubnganga" data-goatcounter-click="ask-to-see-app" data-goatcounter-title="Pressed Ask to see the app">Ask to see it live</a>
+    </div>
+  </section>
+
+  <section class="delay" id="delay">
+    <div class="wrap">
+      <div class="delay-head">
+        <h2>Two containers, one wrong number</h2>
+        <p>Two shipments start with the same typing mistake. One is corrected before the ship sails. The other is found by customs when it lands.</p>
+      </div>
+
+      <div class="controls where">
+        <label class="field port" for="port">Port <select id="port"></select></label>
+        <div id="own" class="own">
+          <label class="field" for="currency">Currency <select id="currency"></select></label>
+          <label class="field" for="ownFree">Free days <input id="ownFree" type="number" min="0" max="30" value="5" inputmode="numeric"></label>
+          <label class="field" for="ownRate">Cost per day <input id="ownRate" type="number" min="0" max="1000000" value="100" inputmode="numeric"></label>
+        </div>
+        <fieldset class="sizes" id="sizes">
+          <legend>Container</legend>
+          <label><input type="radio" name="size" id="size-20" value="20"><span>20 ft</span></label>
+          <label><input type="radio" name="size" id="size-40" value="40" checked><span>40 ft</span></label>
+        </fieldset>
+      </div>
+      <div class="controls">
+        <label class="range" for="fix">Days to get corrected papers <output id="fix-out" for="fix">14</output>
+          <input id="fix" type="range" min="1" max="25" value="14"></label>
+        <label class="field" for="times">Times a year <input id="times" type="number" min="1" max="500" value="4" inputmode="numeric"></label>
+        <button id="play" class="primary" type="button">Watch it happen</button>
+      </div>
+
+      <div class="lanes">
+        <article class="lane">
+          <div class="lane-head"><h3>Corrected before it sailed</h3><p id="lane-a-state"></p></div>
+          <div class="yard" id="lane-a"></div>
+        </article>
+        <article class="lane">
+          <div class="lane-head"><h3>Mistake found by customs</h3><p id="lane-b-state"></p></div>
+          <div class="yard" id="lane-b"></div>
+        </article>
+      </div>
+      <ul class="key on-blue">
+        <li><i class="free"></i>Free day</li>
+        <li><i class="extra"></i>Paid day</li>
+      </ul>
+
+      <div class="cost">
+        <p id="cost-main" class="cost-main" aria-live="polite"></p>
+        <p id="cost-year"></p>
+      </div>
+      <p class="small" id="tariff"></p>
+    </div>
+  </section>
+
+  <section class="wrap list-section">
+    <div class="list-head">
+      <h2>Twelve problems hiding in the paperwork</h2>
+      <p>These are the ones we&rsquo;re going after. Open any of them to see what goes wrong and what Verilade does about it.</p>
+    </div>
+    <div id="problem-index" class="problem-index"></div>
+    <a class="secondary" href="problems.html">See all twelve problems</a>
+  </section>
+
+  <section class="bill" id="bill">
+    <div class="wrap">
+      <div class="bill-intro">
+        <h2>Then audit the bill</h2>
+        <p>After the cargo lands, the same record shows how many days the container was really late. Change any number to try your own case.</p>
+      </div>
+      <form id="bill-form" class="bill-form">
+        <label>Currency <select id="billCurrency"></select></label>
+        <label>Free days <input id="freeDays" type="number" min="0" max="30" value="7" inputmode="numeric"></label>
+        <label>Returned on day <input id="returnedOnDay" type="number" min="1" max="45" value="16" inputmode="numeric"></label>
+        <label>Late days billed <input id="billedDays" type="number" min="0" max="45" value="12" inputmode="numeric"></label>
+        <label>Daily rate <input id="rate" type="number" min="0" max="1000000" value="50" inputmode="numeric"></label>
+      </form>
+      <div id="days" class="days" role="img"></div>
+      <ul class="key">
+        <li><i class="free"></i>Free days</li>
+        <li><i class="late"></i>Really late</li>
+        <li><i class="extra"></i>Billed, but not late</li>
+      </ul>
+      <div class="sum">
+        <p id="bill-result" class="bill-result" aria-live="polite"></p>
+        <p id="bill-maths"></p>
+        <p class="small">A simple example with one daily rate. Many real tariffs rise the longer the container stays out.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap building" id="building">
+    <h2>How Verilade works</h2>
+    <p class="building-lead">Verilade follows a shipment from the supplier&rsquo;s desk to the last bill, and speaks up while a mistake is still cheap to fix. Shipping works much the same way almost everywhere, so it isn&rsquo;t tied to one country or port.</p>
+    <ol class="steps">
+      <li class="s-white"><h3>Extract</h3><p>AI reads the scans, photos and PDFs your suppliers already send, and turns every layout into the same set of fields.</p></li>
+      <li class="s-yellow"><h3>Reconcile</h3><p>A rules engine compares each field across every document, and tests container numbers against the ISO 6346 standard.</p></li>
+      <li class="s-pink"><h3>Resolve</h3><p>It traces each mismatch to the company that must fix it and writes the request. Your team approves and sends it.</p></li>
+      <li class="s-blue"><h3>Audit</h3><p>When the charges arrive, it matches them against the container&rsquo;s real dates and the prices you agreed, and shows what to dispute.</p></li>
+    </ol>
+
+    <h2 class="status-title" id="next">What&rsquo;s built, and what comes next</h2>
+    <p>The app isn&rsquo;t open for sign-up yet. For now, we show it on a call and test it with companies one at a time.</p>
+    <div class="status">
+      <div><h3>Works today</h3>
+        <ul>
+          <li>Comparing the invoice, packing list, bill of lading and certificate of origin</li>
+          <li>Writing a separate correction message for each company that has something to fix</li>
+          <li>Counting down the free days, and what each late day costs</li>
+          <li>Checking bills against your quote, and finding charges you&rsquo;ve already been billed for</li>
+          <li>Comparing the papers with the letter of credit before the bank does</li>
+          <li>Showing what needs attention first, and which suppliers keep making mistakes</li>
+          <li>Keeping each client&rsquo;s shipments together, with updates and reports ready to send</li>
+          <li>Setting it up your way: your checks, papers, warnings, wording and logo</li>
+          <li>Reports, spreadsheets and a history of every change</li>
+        </ul></div>
+      <div><h3>In testing</h3>
+        <ul>
+          <li>AI reading of scans, photos and PDFs in any language, including damaged ones</li>
+          <li>AI sorting a mixed pile of papers</li>
+          <li>Answers to questions about a shipment</li>
+          <li>Translating whole pages and messages</li>
+        </ul>
+        <p>Next, we&rsquo;ll measure this on real past shipments, with the names removed. We&rsquo;re looking for companies to test it with.</p></div>
+      <div><h3>Coming next</h3>
+        <ul>
+          <li>Company accounts, so your team can sign in and see only your shipments</li>
+          <li>Checking that the advance customs filing is there and matches</li>
+        </ul>
+        <p>What comes after that depends on what the first customers need.</p></div>
+    </div>
+
+    <div class="why">
+      <div><h3>Customs wants the details before loading</h3>
+        <p>The US and the EU both want cargo details at least 24 hours before a container is loaded. Kenya added its own rule in August 2026. A mistake now matters before the ship sails.</p>
+        <p class="links"><a href="https://www.ecfr.gov/current/title-19/chapter-I/part-149/section-149.2">US rule</a> <a href="https://customs-taxation.learning.europa.eu/mod/resource/view.php?id=14571">EU rule</a> <a href="https://www.dhl.com/discover/en-ke/logistics-advice/import-export-advice/stay-ahead-of-kenya-s-advance-cargo-declaration-requirement">Kenya rule</a></p></div>
+      <div><h3>A late fix is a harder fix</h3>
+        <p>Before sailing, a bill of lading is still a draft and usually free to change. Afterwards, each correction is charged, and customs may have to be told too.</p>
+        <a href="https://goodhopefreight.com/canton-fair/shipping/amending-shipping-documents-after-issue.html">Good Hope Freight</a></div>
+      <div><h3>Banks see the same mistakes</h3>
+        <p>Banks around the world refuse an estimated 65 to 75 percent of letter of credit documents the first time they see them.</p>
+        <a href="https://academy.iccwbo.org/11-questions-that-will-help-you-master-documentary-credits/">ICC Academy</a></div>
+    </div>
+  </section>
+
+  <section class="close">
+    <div class="wrap close-grid">
+      <div>
+        <h2>What would Verilade find in your files?</h2>
+        <p>Bring one past shipment that went wrong, with the names removed. We&rsquo;ll go through it together and see what could have been caught.</p>
+        <a class="primary" href="https://www.linkedin.com/in/ayubnganga" data-goatcounter-click="message-ayub" data-goatcounter-title="Pressed Message Ayub">Message Ayub on LinkedIn</a>
+      </div>
+      <div class="partner">
+        <h3>Want to back this, or build it with us?</h3>
+        <p>We&rsquo;re talking to people who know shipping and to early investors. Send a message and we&rsquo;ll show you the app and what we plan to build on it.</p>
+      </div>
+    </div>
+    <p class="wrap counted">This page counts visits and button presses, and the country they come from. It uses no cookies, and nothing you type is sent.</p>
+  </section>
+</main>
+
+<script src="checks.js"></script>
+<script src="ports.js"></script>
+<script src="problems-data.js"></script>
+<script src="app.js"></script>
+<script src="extract.js"></script>
+<script src="tour.js"></script>
+<script src="delay.js"></script>
+<script data-goatcounter="https://verilade.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
