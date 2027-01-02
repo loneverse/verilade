@@ -4,7 +4,7 @@
 
 Verilade is an AI platform for freight forwarders, customs brokers and importers. It helps them catch costly problems early, protect their money and stay ahead of every deadline, all in one place.
 
-**[See Verilade in action](https://loneverse.github.io/verilade/)**
+**[See Verilade in action](https://verilade.app/)**
 
 ## What Verilade does
 
