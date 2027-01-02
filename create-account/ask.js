@@ -1,11 +1,10 @@
-// Sends the request to Verilade's server. Until that's running, it writes the message for the person to send.
+// Sends the request to Verilade's server. Until that's running, it writes an email for the person to send.
 const $ = (id) => document.getElementById(id);
-const LINKEDIN = 'https://www.linkedin.com/in/ayubnganga';
 const form = $('ask');
-const ready = SITE.app ? 'server' : SITE.email ? 'email' : 'linkedin';
-if (ready !== 'server') {
+const ready = SITE.app ? 'server' : 'email';
+if (ready === 'email') {
   $('send').textContent = 'Write my request';
-  $('how').textContent = ready === 'email' ? 'This writes an email for you to send. Nothing is sent from this page.' : 'This writes a message for you to send to Ayub on LinkedIn. Nothing is sent from this page.';
+  $('how').textContent = 'This writes an email for you to send. Nothing is sent from this page.';
 }
 
 const problem = (text, box) => {
@@ -47,12 +46,6 @@ form.addEventListener('submit', async (event) => {
   if (ready === 'email') {
     const text = letter(given);
     show('Your request is ready to send', `Send it to ${SITE.email}. If the button doesn\u2019t open your email, copy the message below.`, { text, label: 'Open my email', go: `mailto:${SITE.email}?subject=${encodeURIComponent('A Verilade account for ' + given.company)}&body=${encodeURIComponent(text.replace(/\n/g, '\r\n'))}` });
-    return;
-  }
-  if (ready === 'linkedin') {
-    const text = letter(given);
-    const copied = await navigator.clipboard.writeText(text).then(() => true, () => false);
-    show('Your request is ready to send', `${copied ? 'It\u2019s copied.' : 'Copy the message below.'} Paste it in a message to Ayub on LinkedIn.`, { text, label: 'Message Ayub on LinkedIn', go: LINKEDIN });
     return;
   }
   $('send').disabled = true;

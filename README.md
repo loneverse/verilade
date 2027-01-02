@@ -19,6 +19,6 @@ AI does the heavy work. Your team makes the decisions.
 
 ## Get early access
 
-Verilade is in early testing, and we're choosing the first companies to work with. [Message Ayub on LinkedIn](https://www.linkedin.com/in/ayubnganga).
+Verilade is in early testing, and we're choosing the first companies to work with. [Ask for an account](https://verilade.app/create-account/) or email [hello@verilade.app](mailto:hello@verilade.app).
 
-© 2026 Verilade. All rights reserved.
+© 2027 Verilade. All rights reserved.

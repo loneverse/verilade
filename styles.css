@@ -295,6 +295,12 @@ pre { margin: 12px 0; font: 0.98rem/1.5 var(--text); white-space: pre-wrap; over
 .partner { padding: 26px 28px 28px; background: var(--blue-deep); }
 .partner .quiet { margin-top: 16px; }
 
+/* Says that an email address is copied */
+.copied { position: fixed; left: 50%; bottom: 24px; z-index: 9; width: max-content; max-width: calc(100vw - 32px); padding: 14px 20px; transform: translateX(-50%); background: var(--ink); color: #fff; border-radius: 4px; font-weight: 500; }
+.partner p a { color: inherit; }
+.next-steps p { margin-top: 16px; }
+.next-steps a, .results p a { color: var(--blue); overflow-wrap: anywhere; }
+
 /* Asking for an account */
 .ask-grid { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: 40px 64px; align-items: start; }
 .ask-form { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 20px; justify-items: start; }
